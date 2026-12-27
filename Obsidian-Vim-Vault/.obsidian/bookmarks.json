@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1795919305024,
+      "path": "00-Home.md",
+      "title": "Obsidian & Vim Home"
+    },
+    {
+      "type": "file",
+      "ctime": 1795919305024,
+      "path": "01-GUI-Navigation/Obsidian-Leader-Shortcuts.md",
+      "title": "Leader Shortcuts"
+    },
+    {
+      "type": "file",
+      "ctime": 1795919305024,
+      "path": "01-GUI-Navigation/Vimium-Plus-Controls.md",
+      "title": "Vimium+ Controls"
+    },
+    {
+      "type": "file",
+      "ctime": 1795919305024,
+      "path": "02-Vim-Motions/Vim-Motions-MOC.md",
+      "title": "Vim Motions Practice"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1795782913871,
+      "path": "00-Home.md",
+      "title": "Hyprland Home"
+    },
+    {
+      "type": "file",
+      "ctime": 1795782913871,
+      "path": "01-Keybinds/Window-Management.md",
+      "title": "Window Management"
+    },
+    {
+      "type": "file",
+      "ctime": 1795782913871,
+      "path": "01-Keybinds/Window-Mode-Submap.md",
+      "title": "Window Mode (SUPER+W)"
+    },
+    {
+      "type": "file",
+      "ctime": 1795782913871,
+      "path": "01-Keybinds/Keybinds-MOC.md",
+      "title": "All Keybinds"
+    }
+  ]
+}

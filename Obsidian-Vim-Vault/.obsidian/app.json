@@ -1,0 +1,10 @@
+{
+  "livePreview": true,
+  "readableLineLength": true,
+  "showLineNumber": true,
+  "defaultViewMode": "source",
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "vimMode": true
+}

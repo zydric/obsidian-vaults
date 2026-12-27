@@ -1,0 +1,8 @@
+# Ephemeral Obsidian window/pane layout state
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.trash/
+
+# OS noise
+.DS_Store
+Thumbs.db
